@@ -1,0 +1,186 @@
+[
+  {
+    "id": "1",
+    "title": "Quantum Drift",
+    "genre": [
+      "Sci-Fi",
+      "Action",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Shadow Protocol",
+    "genre": [
+      "Thriller",
+      "Crime"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Neon Horizon",
+    "genre": [
+      "Sci-Fi",
+      "Drama"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Iron Vortex",
+    "genre": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Silent Echoes",
+    "genre": [
+      "Drama",
+      "Mystery"
+    ]
+  },
+  {
+    "id": " 6",
+    "title": "Crimson Skyline",
+    "genre": [
+      "Adventure",
+      "Action"
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Midnight Signal",
+    "genre": [
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Fractured Orbit",
+    "genre": [
+      "Sci-Fi",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Velvet Thunder",
+    "genre": [
+      "Action",
+      "Crime"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Arcadia Run",
+    "genre": [
+      "Adventure",
+      "Drama"
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Glass Empire",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Forgotten Depths",
+    "genre": [
+      "Mystery",
+      "Horror"
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Static Bloom",
+    "genre": [
+      "Sci-Fi",
+      "Romance"
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Paper Suns",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Echo of Ashes",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Zero Latitude",
+    "genre": [
+      "Adventure",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "17",
+    "title": "Obsidian Tide",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ]
+  },
+  {
+    "id": "18",
+    "title": "Woven Circuit",
+    "genre": [
+      "Sci-Fi",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "19",
+    "title": "Hidden Apex",
+    "genre": [
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Chromatic Dusk",
+    "genre": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "21",
+    "title": "New Movie",
+    "genre": [
+      "drama"
+    ]
+  },
+  {
+    "id": "22",
+    "title": "One More",
+    "genre": [
+      "drama",
+      "triller"
+    ]
+  },
+  {
+    "id": "23",
+    "title": "One More",
+    "genre": [
+      "drama",
+      "triller"
+    ]
+  }
+]

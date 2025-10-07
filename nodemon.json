@@ -1,0 +1,7 @@
+{
+  "ext": "js,mjs",
+  "ignore": [
+    "movies/movies.json"
+  ]
+}
+
